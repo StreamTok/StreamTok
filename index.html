@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" dir="ltr">
+<html lang="ar" dir="rtl">
 
 <head>
     <meta charset="UTF-8">
@@ -1237,6 +1237,60 @@
             font-size: 1rem;
         }
 
+        /* Refund policy */
+        .refund {
+            padding: 100px 0;
+            position: relative;
+        }
+
+        .refund-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 30px;
+        }
+
+        .refund-card {
+            background: var(--glass-bg);
+            border: 1px solid var(--glass-border);
+            border-radius: 20px;
+            padding: 30px;
+            backdrop-filter: blur(10px);
+            transition: transform 0.3s, border-color 0.3s;
+        }
+
+        .refund-card:hover {
+            transform: translateY(-6px);
+            border-color: #d4af37;
+        }
+
+        .refund-card i {
+            font-size: 28px;
+            color: #d4af37;
+            margin-bottom: 15px;
+        }
+
+        .refund-card h3 {
+            font-size: 1.2rem;
+            margin-bottom: 10px;
+        }
+
+        .refund-card p {
+            color: var(--gray);
+            font-size: 0.98rem;
+        }
+
+        .refund-note {
+            margin-top: 40px;
+            text-align: center;
+            color: var(--gray);
+            font-size: 0.95rem;
+        }
+
+        .refund-note a {
+            color: #d4af37;
+            text-decoration: none;
+        }
+
         @media (max-width: 1024px) {
             .hero-content {
                 grid-template-columns: 1fr;
@@ -1281,7 +1335,7 @@
 
     <script>
         // Language toggle functionality
-        let currentLang = 'en';
+        let currentLang = 'ar';
 
         const translations = {
             ar: {
@@ -1299,9 +1353,10 @@
                 hero_title: 'ثورة في عالم <span class="highlight">تيك توك لايف</span>',
                 hero_desc: 'StreamTok هو أداة التحكم الذكي في بث TikTok Live مع ردود أفعال تلقائية وأصوات مخصصة لتفاعل أكثر إثارة ومتعة',
                 try_now: 'جرب الآن',
-                price_tag: '6$/شهر',
-                lite_price: '3$/شهر',
-                original_price: '6$/شهر',
+                price_tag: '300 ج.م/شهر',
+                lite_price: '150 ج.م/شهر',
+                original_price: '300 ج.م/شهر',
+                pricing_price: '1000 ج.م',
 
                 // Features
                 features_title: 'مميزات لا مثيل لها',
@@ -1367,6 +1422,18 @@
                 user_guide: 'دليل الاستخدام',
                 privacy: 'سياسة الخصوصية',
                 terms: 'شروط الخدمة',
+                refund_title: 'سياسة المرتجع',
+                refund_desc: 'رضاك يهمنا. إليك كيف تعمل عملية الاسترداد.',
+                refund_c1_title: 'فترة استرداد 7 أيام',
+                refund_c1_desc: 'يمكنك طلب استرداد كامل المبلغ خلال 7 أيام من أول عملية شراء.',
+                refund_c2_title: 'الحالات المؤهلة',
+                refund_c2_desc: 'مشكلة تقنية لم نتمكن من حلها، أو خصم مكرر أو بالخطأ، أو عدم عمل البرنامج كما هو موضح.',
+                refund_c3_title: 'حالات لا يشملها الاسترداد',
+                refund_c3_desc: 'الطلبات بعد مرور 7 أيام، أو التجديدات بعد تاريخ الفوترة، أو الحسابات المخالفة لشروط الخدمة.',
+                refund_c4_title: 'طريقة الطلب',
+                refund_c4_desc: 'راسلنا على البريد الإلكتروني مع ذكر بريد حسابك والسبب. نرد خلال 3 أيام عمل، ويصل المبلغ المعتمد إلى وسيلة الدفع الأصلية خلال 5-10 أيام عمل.',
+                refund_note: 'يمكنك إلغاء اشتراكك الشهري في أي وقت لتجنب التجديد القادم. لديك سؤال؟',
+                refund: 'سياسة المرتجع',
                 copyright: '© 2023 StreamTok. جميع الحقوق محفوظة.'
             },
 
@@ -1388,6 +1455,7 @@
                 price_tag: '$6/month',
                 lite_price: '$3/month',
                 original_price: '$6/month',
+                pricing_price: '$20',
 
                 // Features
                 features_title: 'Unmatched Features',
@@ -1453,6 +1521,18 @@
                 user_guide: 'User Guide',
                 privacy: 'Privacy Policy',
                 terms: 'Terms of Service',
+                refund_title: 'Refund Policy',
+                refund_desc: 'Your satisfaction matters to us. Here is how refunds work.',
+                refund_c1_title: '7-Day Refund Window',
+                refund_c1_desc: 'You can request a full refund within 7 days of your first purchase.',
+                refund_c2_title: 'Eligible Cases',
+                refund_c2_desc: 'A technical issue we could not resolve, a duplicate or mistaken charge, or the software not working as described.',
+                refund_c3_title: 'Non-Refundable Cases',
+                refund_c3_desc: 'Requests after 7 days, renewals after the billing date, or accounts that violated the terms of service.',
+                refund_c4_title: 'How to Request',
+                refund_c4_desc: 'Email us your account email and the reason. We reply within 3 business days, and approved refunds reach the original payment method within 5-10 business days.',
+                refund_note: 'You can cancel your monthly subscription at any time to avoid the next renewal. Questions?',
+                refund: 'Refund Policy',
                 copyright: '© 2023 StreamTok. All rights reserved.'
             }
         };
@@ -1508,6 +1588,7 @@
             document.querySelector('.pricing .section-title h2').textContent = t.pricing_title;
             document.querySelector('.pricing .section-title p').textContent = t.pricing_desc;
             document.querySelector('.pricing-title').textContent = t.premium_plan;
+            document.querySelector('.pricing-price').textContent = t.pricing_price;
             document.querySelector('.pricing-period').textContent = t.monthly;
 
             const pricingFeatures = document.querySelectorAll('.pricing-features li');
@@ -1536,27 +1617,40 @@
             document.querySelector('.cta p').textContent = t.cta_desc;
             document.querySelector('.cta .primary-btn').textContent = t.start_now;
 
-            // Update footer
-            document.querySelector('.footer-col p').textContent = t.footer_desc;
-            document.querySelector('.footer-col h3:nth-of-type(2)').textContent = t.quick_links;
-            document.querySelector('.footer-col:last-child h3').textContent = t.support;
+            // Update refund policy section
+            document.querySelector('.refund .section-title h2').textContent = t.refund_title;
+            document.querySelector('.refund .section-title p').textContent = t.refund_desc;
+            document.querySelectorAll('.refund-card').forEach((card, i) => {
+                card.querySelector('h3').textContent = t['refund_c' + (i + 1) + '_title'];
+                card.querySelector('p').textContent = t['refund_c' + (i + 1) + '_desc'];
+            });
+            const refundNote = document.querySelector('.refund-note');
+            const refundMail = refundNote.querySelector('a');
+            refundNote.textContent = t.refund_note + ' ';
+            refundNote.appendChild(refundMail);
 
-            const footerLinks = document.querySelectorAll('.footer-col:last-child ul li a');
-            const supportLinks = [t.help_center, t.faq, t.user_guide, t.privacy, t.terms];
+            // Update footer
+            const footerCols = document.querySelectorAll('.footer-col');
+            footerCols[0].querySelector('p').textContent = t.footer_desc;
+            footerCols[1].querySelector('h3').textContent = t.quick_links;
+            footerCols[2].querySelector('h3').textContent = t.support;
+
+            const footerLinks = footerCols[2].querySelectorAll('ul li a');
+            const supportLinks = [t.help_center, t.faq, t.user_guide, t.privacy, t.terms, t.refund];
             footerLinks.forEach((link, index) => {
                 if (supportLinks[index]) {
                     link.textContent = supportLinks[index];
                 }
             });
 
-            document.querySelector('footer p').textContent = t.copyright;
+            document.querySelector('.copyright p').textContent = t.copyright;
 
             // Update HTML direction
             document.documentElement.dir = currentLang === 'ar' ? 'rtl' : 'ltr';
             document.documentElement.lang = currentLang;
         }
-        // Initialize page with English language
-        updateLanguage();
+        // Initialize page with default language after DOM is loaded
+        document.addEventListener('DOMContentLoaded', updateLanguage);
     </script>
 </head>
 
@@ -1752,6 +1846,39 @@
         </div>
     </section>
 
+    <!-- Refund Policy Section -->
+    <section class="refund" id="refund">
+        <div class="container">
+            <div class="section-title">
+                <h2>Refund Policy</h2>
+                <p>Your satisfaction matters to us. Here is how refunds work.</p>
+            </div>
+            <div class="refund-grid">
+                <div class="refund-card">
+                    <i class="fas fa-calendar-check"></i>
+                    <h3>7-Day Refund Window</h3>
+                    <p>You can request a full refund within 7 days of your first purchase.</p>
+                </div>
+                <div class="refund-card">
+                    <i class="fas fa-circle-check"></i>
+                    <h3>Eligible Cases</h3>
+                    <p>A technical issue we could not resolve, a duplicate or mistaken charge, or the software not working as described.</p>
+                </div>
+                <div class="refund-card">
+                    <i class="fas fa-circle-xmark"></i>
+                    <h3>Non-Refundable Cases</h3>
+                    <p>Requests after 7 days, renewals after the billing date, or accounts that violated the terms of service.</p>
+                </div>
+                <div class="refund-card">
+                    <i class="fas fa-envelope-open-text"></i>
+                    <h3>How to Request</h3>
+                    <p>Email us your account email and the reason. We reply within 3 business days, and approved refunds reach the original payment method within 5-10 business days.</p>
+                </div>
+            </div>
+            <p class="refund-note">You can cancel your monthly subscription at any time to avoid the next renewal. Questions? <a href="mailto:streamtok.eg@gmail.com">streamtok.eg@gmail.com</a></p>
+        </div>
+    </section>
+
     <!-- CTA Section -->
     <section class="cta">
         <div class="container">
@@ -1768,13 +1895,6 @@
                 <div class="footer-col">
                     <h3>StreamTok</h3>
                     <p>Smart control tool for TikTok Live with automatic reactions and custom sounds</p>
-                    <div class="social-links">
-                        <a href="#"><i class="fab fa-facebook-f"></i></a>
-                        <a href="#"><i class="fab fa-twitter"></i></a>
-                        <a href="#"><i class="fab fa-instagram"></i></a>
-                        <a href="#"><i class="fab fa-youtube"></i></a>
-                        <a href="#"><i class="fab fa-tiktok"></i></a>
-                    </div>
                 </div>
                 <div class="footer-col">
                     <h3>Quick Links</h3>
@@ -1794,14 +1914,15 @@
                         <li><a href="#">User Guide</a></li>
                         <li><a href="#">Privacy Policy</a></li>
                         <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#refund">Refund Policy</a></li>
                     </ul>
                 </div>
                 <div class="footer-col">
                     <h3>Contact Us</h3>
                     <ul>
-                        <li><i class="fas fa-envelope"></i> support@streamtok.com</li>
-                        <li><i class="fas fa-phone"></i> +201140018541</li>
-                        <li><i class="fas fa-map-marker-alt"></i> EGYPT </li>
+                        <li><i class="fas fa-envelope"></i> <a href="mailto:streamtok.eg@gmail.com" style="color: inherit; text-decoration: none;">streamtok.eg@gmail.com</a></li>
+                        <li><i class="fas fa-phone"></i> <a href="tel:01028375914" style="color: inherit; text-decoration: none;" dir="ltr">01028375914</a></li>
+                        <li><i class="fas fa-map-marker-alt"></i> مصر / EGYPT</li>
                     </ul>
                 </div>
             </div>
