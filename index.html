@@ -950,6 +950,17 @@
             color: var(--gray);
         }
 
+        .pricing-egp {
+            display: inline-block;
+            margin-top: 10px;
+            padding: 6px 14px;
+            border-radius: 20px;
+            font-size: 0.95rem;
+            color: #d4af37;
+            border: 1px solid rgba(212, 175, 55, 0.5);
+            background: rgba(212, 175, 55, 0.08);
+        }
+
         .pricing-body {
             padding: 40px;
         }
@@ -1353,10 +1364,11 @@
                 hero_title: 'ثورة في عالم <span class="highlight">تيك توك لايف</span>',
                 hero_desc: 'StreamTok هو أداة التحكم الذكي في بث TikTok Live مع ردود أفعال تلقائية وأصوات مخصصة لتفاعل أكثر إثارة ومتعة',
                 try_now: 'جرب الآن',
-                price_tag: '300 ج.م/شهر',
+                price_tag: '$15/شهر (≈ 810 ج.م)',
                 lite_price: '150 ج.م/شهر',
                 original_price: '300 ج.م/شهر',
-                pricing_price: '1000 ج.م',
+                pricing_price: '$15',
+                pricing_egp: '≈ 810 ج.م شهرياً (حسب سعر الصرف)',
 
                 // Features
                 features_title: 'مميزات لا مثيل لها',
@@ -1452,10 +1464,11 @@
                 hero_title: 'Revolution in <span class="highlight">TikTok Live</span>',
                 hero_desc: 'StreamTok is the smart control tool for TikTok Live streaming with automatic reactions and custom sounds for more engaging and fun interaction',
                 try_now: 'Try Now',
-                price_tag: '$6/month',
+                price_tag: '$15/month (≈ 810 EGP)',
                 lite_price: '$3/month',
                 original_price: '$6/month',
-                pricing_price: '$20',
+                pricing_price: '$15',
+                pricing_egp: '≈ 810 EGP per month (based on the exchange rate)',
 
                 // Features
                 features_title: 'Unmatched Features',
@@ -1590,6 +1603,7 @@
             document.querySelector('.pricing-title').textContent = t.premium_plan;
             document.querySelector('.pricing-price').textContent = t.pricing_price;
             document.querySelector('.pricing-period').textContent = t.monthly;
+            document.querySelector('.pricing-egp').textContent = t.pricing_egp;
 
             const pricingFeatures = document.querySelectorAll('.pricing-features li');
             pricingFeatures.forEach((li, index) => {
@@ -1701,7 +1715,7 @@
                             onclick="window.open('https://github.com/StreamTok/StreamTok/releases/download/v3.0.0/StreamTok.Setup.1.0.0.exe', '_blank')"
                             style="background: linear-gradient(90deg, var(--primary), var(--secondary)); border: none; padding: 15px 30px; border-radius: 30px; font-weight: bold; cursor: pointer; color: #fff; font-size: 1.2rem;">
                             Download StreamTok <span class="price-tag"
-                                style="background: rgba(255,255,255,0.2); padding: 5px 10px; border-radius: 15px; margin-left: 10px; font-size: 0.9rem;">$20/month</span>
+                                style="background: rgba(255,255,255,0.2); padding: 5px 10px; border-radius: 15px; margin-left: 10px; font-size: 0.9rem;">$15/month (≈ 810 EGP)</span>
                         </button>
                     </div>
                 </div>
@@ -1794,8 +1808,9 @@
                 <div class="pricing-card original-card" style="max-width: 500px; width: 100%;">
                     <div class="pricing-header">
                         <div class="pricing-title">StreamTok Premium</div>
-                        <div class="pricing-price">$20</div>
+                        <div class="pricing-price">$15</div>
                         <div class="pricing-period">monthly only</div>
+                        <div class="pricing-egp">≈ 810 EGP per month (based on the exchange rate)</div>
                         <div class="pricing-desc">The ultimate unified tool for professional streamers</div>
                     </div>
                     <div class="pricing-body">
