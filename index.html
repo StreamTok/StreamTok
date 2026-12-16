@@ -1553,7 +1553,6 @@
             document.querySelector('a[href="#contact"]').textContent = t.nav_contact;
 
             // Update buttons safely
-            if (document.getElementById('downloadBtn')) document.getElementById('downloadBtn').textContent = t.download_btn || 'Download Now';
             if (document.getElementById('langToggle')) document.getElementById('langToggle').textContent = t.lang_toggle;
             if (document.querySelector('.lite-btn')) document.querySelector('.lite-btn').textContent = t.download_lite;
             if (document.querySelector('.original-btn')) document.querySelector('.original-btn').textContent = t.download_original;
@@ -1561,7 +1560,6 @@
             // Update hero section
             document.querySelector('.hero-text h1').innerHTML = t.hero_title;
             document.querySelector('.hero-text p').textContent = t.hero_desc;
-            document.querySelector('.primary-btn').innerHTML = t.try_now + ' <span class="price-tag">' + t.price_tag + '</span>';
 
             // Update features section
             document.querySelector('.features .section-title h2').textContent = t.features_title;
@@ -1678,11 +1676,6 @@
             <div class="header-buttons">
                 <button id="langToggle" class="lang-toggle" onclick="toggleLanguage()"
                     style="border-color: #d4af37; color: #fdf5e6;">🌍 العربية</button>
-                <button class="cta-button"
-                    onclick="window.open('', '_blank')"
-                    id="downloadBtn"
-                    style="background: linear-gradient(90deg, #d4af37, #b8860b); color: #fff; border: none; padding: 10px 20px; border-radius: 20px; font-weight: bold; cursor: pointer;">Download
-                    Now</button>
             </div>
         </div>
     </header>
@@ -1696,14 +1689,6 @@
                     <h1>Revolution in <span class="highlight">TikTok Live</span></h1>
                     <p>StreamTok is the smart control tool for TikTok Live streaming with automatic reactions and custom
                         sounds for more engaging and fun interaction</p>
-                    <div class="hero-buttons">
-                        <button class="primary-btn"
-                            onclick="window.open('', '_blank')"
-                            style="background: linear-gradient(90deg, var(--primary), var(--secondary)); border: none; padding: 15px 30px; border-radius: 30px; font-weight: bold; cursor: pointer; color: #fff; font-size: 1.2rem;">
-                            Download StreamTok <span class="price-tag"
-                                style="background: rgba(255,255,255,0.2); padding: 5px 10px; border-radius: 15px; margin-left: 10px; font-size: 0.9rem;">$15/month</span>
-                        </button>
-                    </div>
                 </div>
                 <div class="hero-visual">
                     <div class="phone-mockup">
@@ -1809,8 +1794,7 @@
                             <li><i class="fas fa-check-circle"></i> Bilingual interface (Arabic/English)</li>
                             <li><i class="fas fa-check-circle"></i> Free updates and premium support</li>
                         </ul>
-                        <button class="pricing-button"
-                            onclick="window.open('', '_blank')">Start
+                        <button class="pricing-button">Start
                             Your Experience Now</button>
                     </div>
                 </div>
